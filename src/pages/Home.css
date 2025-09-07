@@ -1,0 +1,52 @@
+.home-section {
+  background: linear-gradient(to right, #004e92, #000428);
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.home-title {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  animation: fadeInDown 1s ease-in-out;
+}
+
+.home-subtitle {
+  font-size: 1.3rem;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.home-subtitle span {
+  color: #ffd700;
+  font-weight: bold;
+}
+
+.explore-btn {
+  background: #ffd700;
+  color: #000;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.explore-btn:hover {
+  background: #fff;
+  color: #004e92;
+  transform: scale(1.05);
+}
+
+/* Animation */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

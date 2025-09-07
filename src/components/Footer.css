@@ -1,0 +1,51 @@
+.footer {
+  background: #0f172a;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+}
+
+.footer-content p {
+  margin: 6px 0;
+  font-size: 0.95rem;
+}
+
+.designed-by {
+  margin-top: 8px;
+  font-size: 0.9rem;
+  color: #facc15;
+}
+
+.social-links {
+  margin-top: 12px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.social-btn {
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.social-btn.instagram {
+  background: #e4405f;
+  color: white;
+}
+
+.social-btn.instagram:hover {
+  background: #c13584;
+}
+
+.social-btn.whatsapp {
+  background: #25d366;
+  color: white;
+}
+
+.social-btn.whatsapp:hover {
+  background: #128c7e;
+}
